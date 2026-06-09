@@ -1,0 +1,6 @@
+2026-06-09 16:36:57,340 - INFO - Spawning 2 process(es)
+2026-06-09 16:36:58,636 - INFO - PID=5476 | START | group=['camera_1', 'camera_2']
+2026-06-09 16:36:58,636 - INFO - PID=8736 | START | group=['camera_3', 'camera_4']
+2026-06-09 16:50:50,086 - INFO - Spawning 2 process(es)
+2026-06-09 16:50:51,126 - INFO - PID=2864 | START | group=['camera_1', 'camera_2']
+2026-06-09 16:50:51,199 - INFO - PID=3336 | START | group=['camera_3', 'camera_4']

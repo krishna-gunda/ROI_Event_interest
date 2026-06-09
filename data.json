@@ -1,0 +1,46 @@
+{
+    "camera_1":
+        {
+            "camera_id": "camera_1",
+            "camera_ip": "192.168.0.1",
+            "rtsp": "camera1",
+            "usecase": ["Car","Bike"],
+            "model": "yolov7",
+            "video_path": "C:\\Users\\DELL\\Desktop\\DL Major\\videos\\Bike_video.mp4"
+
+        },
+    "camera_2":
+        {
+            "camera_id": "camera_2",
+            "camera_ip": "192.168.0.1",
+            "rtsp": "camera2",
+            "usecase": ["Helmet","Jacket"],
+            "model": "yolov7",
+            "video_path": "C:\\Users\\DELL\\Desktop\\DL Major\\videos\\Fire_smoke_video.mp4"
+
+        },
+    "camera_3":
+        {
+            "camera_id": "camera_3",
+            "camera_ip": "192.168.0.1",
+            "rtsp": "camera3",
+            "usecase": ["person"],
+            "model": "yolov7",
+            "video_path": "C:\\Users\\DELL\\Desktop\\DL Major\\videos\\Person_video.mp4"
+
+        },
+    "camera_4":
+        {
+            "camera_id": "camera_4",
+            "camera_ip": "192.168.0.1",
+            "rtsp": "camera4",
+            "usecase": ["Fire","Smoke"],
+            "model": "yolov7",
+            "video_path": "C:\\Users\\DELL\\Desktop\\DL Major\\videos\\Video.mp4"
+
+        }
+
+
+}
+
+

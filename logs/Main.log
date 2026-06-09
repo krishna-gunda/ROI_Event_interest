@@ -1,0 +1,21 @@
+2026-06-09 14:09:15,819 - INFO - Application started
+2026-06-09 14:09:15,850 - ERROR - line 33 | ResponseError: unknown command 'HELLO'
+2026-06-09 14:10:11,946 - INFO - Application started
+2026-06-09 14:10:11,979 - ERROR - line 33 | ResponseError: unknown command 'HELLO'
+2026-06-09 16:32:36,555 - INFO - Application started
+2026-06-09 16:32:36,592 - ERROR - line 33 | ResponseError: unknown command 'HELLO'
+2026-06-09 16:33:07,149 - INFO - Application started
+2026-06-09 16:33:07,165 - ERROR - line 33 | ResponseError: unknown command 'HELLO'
+2026-06-09 16:34:10,009 - INFO - Application started
+2026-06-09 16:34:10,026 - ERROR - line 33 | ResponseError: unknown command 'HELLO'
+2026-06-09 16:36:57,300 - INFO - Application started
+2026-06-09 16:36:57,332 - INFO - Redis connected
+2026-06-09 16:36:57,337 - INFO - Key not found — loading from cameras.json
+2026-06-09 16:36:57,340 - INFO - Loaded 4 cameras into Redis
+2026-06-09 16:36:57,340 - INFO - Total cameras: 4
+2026-06-09 16:36:57,340 - INFO - Groups: [['camera_1', 'camera_2'], ['camera_3', 'camera_4']]
+2026-06-09 16:50:50,068 - INFO - Application started
+2026-06-09 16:50:50,086 - INFO - Redis connected
+2026-06-09 16:50:50,086 - INFO - Key found in Redis
+2026-06-09 16:50:50,086 - INFO - Total cameras: 4
+2026-06-09 16:50:50,086 - INFO - Groups: [['camera_1', 'camera_2'], ['camera_3', 'camera_4']]
